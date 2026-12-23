@@ -55,7 +55,7 @@ nav a{padding-block:10px;text-decoration:none}nav a:hover{text-decoration:underl
 .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 44px;margin-top:clamp(56px,7vw,92px);padding-top:clamp(38px,4vw,54px);border-top:3px solid var(--navy)}
 .feat p{margin-top:6px;max-width:36ch}
 .priv{padding-block:clamp(56px,7.5vw,104px);display:grid;grid-template-columns:1fr 1.5fr;gap:32px 64px}
-.priv h2{color:#fff}
+.priv h2{color:#fff}.date{margin-top:12px;color:var(--sky);font-size:16px}
 dt{font-weight:700;font-size:19px;color:#fff}dd{margin:4px 0 24px;max-width:58ch}dd:last-child{margin-bottom:0}
 .stat{background:var(--blue);color:#fff;padding-block:clamp(44px,5vw,68px)}
 .stat .in{display:grid;grid-template-columns:1fr 1.5fr;gap:24px 64px}
@@ -116,19 +116,21 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 30p
 </section>
 
 <section id="privacy"><div class="in priv">
- <h2>Your browsing stays yours</h2>
+ <div><h2>Privacy policy</h2><p class="date">Effective December 23, 2026</p></div>
  <dl>
-  <dt>No analytics or ads</dt><dd>Axon has no analytics or advertising code. The websites you visit have their own privacy policies.</dd>
-  <dt>History and favorites</dt><dd>Both are stored on your iPad.</dd>
-  <dt>Saved logins</dt><dd>Passwords are kept in the iPad’s Keychain and open only with Face ID or your passcode.</dd>
-  <dt>Search</dt><dd>Searches from the address bar go to Google.</dd>
-  <dt>Camera, microphone and location</dt><dd>Websites can use these only if you allow it. The camera can also scan documents.</dd>
+  <dt>What the developer receives</dt><dd>Axon doesn’t send your browsing to its developer. It has no account, analytics or advertising code. During testing, Apple shares TestFlight information with the developer, such as crash reports, usage and any feedback you send.</dd>
+  <dt>What stays on your iPad</dt><dd>Your tabs, history, favorites, site rules, website data and downloads are stored on your iPad. Your iPad backups may include some of them.</dd>
+  <dt>Websites and search</dt><dd>The websites you open receive the information any browser sends them, under their own privacy policies. Searches from the address bar go to Google. Apple’s web engine may check websites for fraud.</dd>
+  <dt>Passwords</dt><dd>Axon doesn’t save passwords. You can fill them in with your iPad’s password app.</dd>
+  <dt>Camera, microphone, location and photos</dt><dd>Websites can use the camera, microphone or location only if you allow it. Axon can save pictures to your photo library, but it can’t browse your photos.</dd>
+  <dt>Deleting your data</dt><dd>Use Clear History in the ••• menu to delete history, and Sign Out of Every Site in Settings to delete cookies and site data. Deleting Axon removes the rest, including downloads, except pictures you saved to your photo library.</dd>
+  <dt>Questions and changes</dt><dd>Email <a href="mailto:keithmur@mit.edu">keithmur@mit.edu</a>. Any change to this policy will appear on this page with a new date.</dd>
  </dl>
 </div></section>
 
 <section class="stat" id="contact"><div class="in">
  <h2>In testing now</h2>
- <div><p>Axon is being tested privately through Apple’s TestFlight. It’s made for iPad and isn’t on the App Store yet.</p>
+ <div><p>Axon is being tested through Apple’s TestFlight. It’s made for iPad and isn’t on the App Store yet.</p>
  <p><b>Contact:</b> <a href="mailto:keithmur@mit.edu">keithmur@mit.edu</a></p></div>
 </div></section>
 </main>
